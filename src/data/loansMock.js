@@ -1,0 +1,40 @@
+const loansMock = [
+  {
+    id: 1,
+    name: "Crédit consommation",
+    reference: "LN-2024-0001",
+    status: "En cours", // "En cours" | "En retard" | "Soldé"
+    amount: 5000000,
+    currency: "CDF",
+    rate: 14.5,
+    durationMonths: 24,
+    remainingAmount: 3200000,
+    nextDueDate: "2025-12-05",
+    nextDueAmount: 250000,
+    accountDebit: "Compte courant principal",
+    startDate: "15/01/2024",
+    endDate: "15/01/2026",
+    periodicity: "Mensuelle",
+    lastPaymentDate: "05/11/2025",
+  },
+  {
+    id: 2,
+    name: "Crédit immobilier",
+    reference: "LN-2023-0045",
+    status: "En cours",
+    amount: 80000,
+    currency: "USD",
+    rate: 9.2,
+    durationMonths: 180,
+    remainingAmount: 64500,
+    nextDueDate: "2025-12-10",
+    nextDueAmount: 520,
+    accountDebit: "Compte salaire",
+    startDate: "01/09/2023",
+    endDate: "01/09/2038",
+    periodicity: "Mensuelle",
+    lastPaymentDate: "10/11/2025",
+  },
+];
+
+export default loansMock;
